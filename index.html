@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            width: 100%;
+            overflow-x: hidden;
+            font-family: 'Segoe UI', sans-serif;
+            line-height: 1.5;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /*==============NAVBAR SECTION START===========*/
+        .container {
+            width: 100%;
+            height: 100vh;
+            background-image: url("Assetes/s1.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        nav {
+            height: 80px;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            /* position: fixed;*/
+            top: 0;
+            left: 0;
+            padding: 0 200px;
+        }
+
+        .logo {
+            color: white;
+            font-size: 35px;
+            font-weight: bold;
+            transition: 1s;
+        }
+
+        .logo:hover {
+            color: #d9a066;
+            transform: scale(1.08);
+            text-shadow: 0 0 20px rgba(217, 160, 102, .8);
+        }
+
+        .menu {
+            display: flex;
+            align-items: center;
+            gap: 55px;
+            justify-content: flex-end;
+            transition: 2s;
+        }
+
+        .menu a:hover {
+            color: #8b5e3c;
+        }
+
+        nav .menu a {
+            color: white;
+            text-decoration: none;
+            font-size: 20px;
+        }
+
+        nav .menu button {
+            height: 25px;
+            width: 80px;
+        }
+
+        .container .icon {
+            width: 50px;
+            height: 50px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        /*=============NAVBAR SECTION END===========*/
+
+        /*=============HERO SECTION START===========*/
+        .hero {
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-content {
+            width: 45%;
+            padding-left: 200px;
+        }
+
+        .welcome {
+            color: #fff;
+            font-size: 18px;
+            letter-spacing: 4px;
+            font-weight: 500;
+            margin-bottom: 20px;
+            font-family: 'Segoe UI';
+        }
+
+        .hero-content h1 {
+            color: #fff;
+            font-size: 68px;
+            line-height: 1.1;
+            font-weight: bold;
+            margin-bottom: 25px;
+            font-family: 'Segoe UI';
+        }
+
+        .hero-text {
+            color: #f3f3f3;
+            font-size: 17px;
+            line-height: 30px;
+            width: 430px;
+            margin-bottom: 40px;
+        }
+
+        .btn {
+            text-decoration: none;
+            color: #000;
+            background: #fff;
+            padding: 15px 35px;
+            border-radius: 50px;
+            font-size: 17px;
+            font-weight: 600;
+            transition: .3s;
+        }
+
+        .btn:hover {
+            background: #8b5e3c;
+            color: #fff;
+        }
+
+        /*==============HERO SECTION END============*/
+        /*=============ICON SECTION START===========*/
+        .icons {
+            width: 100%;
+            height: 120px;
+            background: #efe5d5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 200px;
+        }
+
+        .icon-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .icon-box i {
+            font-size: 50px;
+            color: #5b5147;
+            margin-bottom: 10px;
+            transition: 0.4s;
+        }
+
+        .icon-box i:hover {
+            transform: scale(1.05);
+        }
+
+        .icon-box p {
+            font-size: 20px;
+            color: #4a433d;
+            cursor: pointer;
+        }
+
+        /*=============ICON SECTION END===========*/
+
+        /*=============CARD SECTION START===========*/
+        .txt1 h4 {
+            height: 10vh;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 30px;
+        }
+
+        .card {
+            height: 55vh;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            /* background-color: #8b5e3c;*/
+        }
+
+        .card1 {
+            height: 410px;
+            width: 270px;
+            background-color: #eeebe6;
+            border: 2px solid #c4bdb2;
+            border-radius: 20px;
+            padding: 8px;
+            transition: 01s;
+        }
+
+        .card1:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+            background-color: #8b5e3c;
+            color: white;
+
+        }
+
+        .card .card1 img {
+            border-radius: 20px;
+            height: 250px;
+            width: 250px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .card .card1 h3 {
+            font-size: 25px;
+            line-height: 2;
+        }
+
+        .card .card1 button {
+            background-color: #8b5e3c;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: 1s;
+        }
+
+        .card .card1 button:hover {
+            background-color: #eeebe6;
+            color: black;
+        }
+
+        .price-btn {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 10px;
+        }
+
+        .price-btn p {
+            margin: 0;
+        }
+
+        /*=============CARD SECTION END===========*/
+
+        /*=============EXPLORE SECTION START===========*/
+        .explore {
+            height: 45vh;
+            width: 100%;
+            background-color: #e2d9c8;
+            display: flex;
+        }
+
+        .left {
+            width: 30%;
+        }
+
+        .text {
+            width: 50%;
+            padding: 120px;
+        }
+
+        .explore h2 {
+            font-size: 38px;
+        }
+
+        .right {
+            width: 30%;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .left img {
+            width: 600px;
+            max-width: none;
+        }
+
+        .right img {
+            width: 650px;
+            max-width: none;
+            padding-left: 0;
+        }
+
+        .explore button {
+            height: 40px;
+            width: 170px;
+            background-color: #8b5e3c;
+            color: white;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        .txt2 {
+            width: 100%;
+            height: 180px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: #fff;
+        }
+
+        .txt2 h3 {
+            font-size: 28px;
+            color: #5b5147;
+            margin-bottom: 8px;
+        }
+
+        .txt2 h2 {
+            font-size: 42px;
+            color: #2f2118;
+        }
+
+        /*=============EXPLORE SECTION END===========*/
+
+        /*=============REVIEW SECTION START===========*/
+        .review-section {
+            width: 100%;
+            padding: 70px 0;
+            text-align: center;
+            background: #fff;
+
+        }
+
+        .review-section h3 {
+            font-size: 32px;
+            color: #4d3b2d;
+        }
+
+        .review-section h2 {
+            font-size: 40px;
+            margin-top: 10px;
+            color: #2d2118;
+            text-transform: uppercase;
+        }
+
+        .customer-review {
+            width: 80%;
+            margin: 50px auto;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        .customer-review1 {
+            width: 310px;
+            background: #f5f0e8;
+            padding: 18px;
+            border-radius: 15px;
+            border: 1px solid transparent;
+            transition: all 0.4s ease;
+        }
+
+        .customer-review1:hover {
+            transform: translateY(-10px) scale(1.03);
+            /* box-shadow: 0 20px 40px rgba(0,0,0,0.2);*/
+            border: 2px solid #c8b8a5;
+            box-shadow: 24px 24px 48px #bababa;
+        }
+
+        .customer-review2 {
+            transform: scale(0.97);
+
+        }
+
+        .top {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .profile {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .profile img {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .profile h4 {
+            font-size: 16px;
+        }
+
+        .profile p {
+            font-size: 13px;
+            color: #666;
+        }
+
+        .star {
+            color: #ffb400;
+            font-size: 14px;
+        }
+
+        .review {
+            margin-top: 15px;
+            text-align: left;
+            font-size: 13px;
+            color: #444;
+            line-height: 22px;
+        }
+
+        /*=============REVIEW SECTION END=============*/
+
+        /*================ FOOTER FIRST SECTION =================*/
+
+        .footer {
+            width: 100%;
+            min-height: 48vh;
+            background: #e6dccb;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .left1 {
+            width: 25%;
+        }
+
+        .left1 img {
+            width: 100%;
+            height: 48vh;
+            object-fit: cover;
+        }
+
+        .text3 {
+            width: 50%;
+            padding: 50px;
+            text-align: center;
+
+            /*========== Glassmorphism Start ==========*/
+
+            background: rgba(255, 255, 255, .28);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(255, 255, 255, .35);
+            border-radius: 30px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, .12);
+
+            /*========== Glassmorphism End ==========*/
+
+            animation: floatBox 4s ease-in-out infinite;
+            transition: .4s;
+        }
+
+        .text3:hover {
+            box-shadow: 0 25px 60px rgba(139, 94, 60, .25);
+            transform: scale(1.03);
+        }
+
+        /*========== Floating Animation Start ==========*/
+
+        @keyframes floatBox {
+            0% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-8px);
+            }
+
+            100% {
+                transform: translateY(0);
+            }
+        }
+
+        /*========== Floating Animation End ==========*/
+
+        .text3 h2 {
+            font-size: 42px;
+            color: #2b2119;
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .text3 h2::after {
+            content: "";
+            position: absolute;
+            left: 50%;
+            bottom: -8px;
+            width: 0;
+            height: 3px;
+            background: #8b5e3c;
+            transform: translateX(-50%);
+            transition: .4s;
+        }
+
+        .text3:hover h2 {
+            color: #8b5e3c;
+        }
+
+        .text3:hover h2::after {
+            width: 100%;
+        }
+
+        .text3 p {
+            color: #555;
+            font-size: 18px;
+            margin: 30px 0;
+        }
+
+        .mail {
+            width: 260px;
+            height: 50px;
+            border: none;
+            border-radius: 30px;
+            background: #fff;
+            color: #8b5e3c;
+            font-size: 16px;
+            font-weight: 600;
+            margin-right: 12px;
+            cursor: pointer;
+            transition: .35s;
+        }
+
+        .mail:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, .15);
+        }
+
+        .footer button {
+            width: 170px;
+            height: 50px;
+            border: none;
+            border-radius: 30px;
+            background: #8b5e3c;
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+            transition: .35s;
+        }
+
+        .footer button:hover {
+            background: #6e4427;
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px rgba(139, 94, 60, .35);
+        }
+
+        .right1 {
+            width: 25%;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .right1 img {
+            width: 100%;
+            height: 48vh;
+            object-fit: cover;
+        }
+
+        /*=============== FOOTER FIRST SECTION END ================*/
+
+        /*============= FOOTER SECOND SECTION START =============*/
+        .footer2 {
+            width: 100%;
+            background: #35281d;
+            padding: 70px 90px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            transition: .5s ease;
+        }
+
+        .footer2:hover {
+            box-shadow: inset 0 0 45px rgba(217, 160, 102, .18);
+        }
+
+        /* Logo */
+
+        .footer-logo h2 {
+            color: #fff;
+            font-size: 40px;
+            font-family: Georgia, serif;
+            cursor: pointer;
+            transition: .4s ease;
+        }
+
+        .footer-logo h2:hover {
+            color: #d9a066;
+            transform: scale(1.08);
+            text-shadow: 0 0 20px rgba(217, 160, 102, .8);
+        }
+
+        /* Footer Columns */
+
+        .footer-box {
+            display: flex;
+            flex-direction: column;
+            transition: .4s ease;
+        }
+
+        .footer-box:hover {
+            transform: translateY(-8px);
+        }
+
+        /* Heading */
+
+        .footer-box h3 {
+            color: #fff;
+            font-size: 22px;
+            margin-bottom: 22px;
+            cursor: pointer;
+            transition: .35s;
+        }
+
+        .footer-box h3:hover {
+            color: #d9a066;
+            letter-spacing: 2px;
+        }
+
+        /* Links */
+
+        .footer-box a {
+            color: #ececec;
+            text-decoration: none;
+            font-size: 17px;
+            margin-bottom: 14px;
+            display: inline-block;
+            position: relative;
+            transition: .35s ease;
+        }
+
+        .footer-box a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -3px;
+            width: 0%;
+            height: 2px;
+            background: #d9a066;
+            transition: .35s;
+        }
+
+        .footer-box a:hover {
+            color: #d9a066;
+            transform: translateX(10px);
+        }
+
+        .footer-box a:hover::after {
+            width: 100%;
+        }
+
+        /* Social Icons */
+
+        .social-icons {
+            display: flex;
+            gap: 18px;
+            margin-top: 10px;
+        }
+
+        .social-icons a {
+            width: 45px;
+            height: 45px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+            color: #fff;
+            text-decoration: none;
+            font-size: 20px;
+            border: 2px solid rgba(255, 255, 255, .2);
+            transition: .4s ease;
+        }
+
+        .social-icons a:hover {
+            background: #d9a066;
+            color: #35281d;
+            border-color: #fff;
+            transform: translateY(-8px) scale(1.15) rotate(8deg);
+            box-shadow: 0 0 18px rgba(217, 160, 102, .7);
+        }
+
+        /*============= FOOTER SECOND SECTION END =============*/
+    </style>
+</head>
+
+<body>
+    <!----=========NAVBAR SECTION START=========-->
+    <div class="container" id="home">
+        <nav>
+            <div class="logo">Saniya's Café</div>
+           <div class="menu">
+            <a href="#home">Home</a>
+            <a href="#coffee">Coffee</a>
+            <a href="#dessert">Dessert</a>
+            <a href="#shop">Shop</a>
+            <a href="#about">About</a>
+            <a href="#login">Login</a>
+          </div>
+            <div class="icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+        </nav>
+        <!----=========NAVBAR SECTION END=========-->
+
+        <!----=========HERO SECTION START=========-->
+        <section class="hero">
+            <div class="hero-content">
+                <p class="welcome">WELCOME</p>
+                <h1>
+                    We serve the <br>
+                    richest coffee in <br>
+                    the city!
+                </h1>
+                <p class="hero-text">
+                    Experience the perfect blend of rich flavor and
+                    freshly brewed coffee in every single cup.
+                </p>
+                <a href="#" class="btn">Order Now</a>
+            </div>
+        </section>
+    </div>
+    <!----==========HERO SECTION END==========-->
+
+    <!----=========ICON SECTION START=========-->
+    <section class="icons">
+        <div class="icon-box">
+            <i class="fa-solid fa-mug-hot"></i>
+            <p>Hot Coffee</p>
+        </div>
+        <div class="icon-box">
+            <i class="fa-solid fa-mug-saucer"></i>
+            <p>Cold Coffee</p>
+        </div>
+        <div class="icon-box">
+            <i class="fa-solid fa-mug-hot"></i>
+            <p>Cup Coffee</p>
+        </div>
+        <div class="icon-box">
+            <i class="fa-solid fa-cake-candles"></i>
+            <p>Dessert</p>
+        </div>
+    </section>
+    <!----============ICON SECTION END==============-->
+
+    <!----========CARD FIRST SECTION START==========-->
+    <section class="txt1" id="coffee">
+        <h4>OUR SPECIAL COFFEE</h4>
+    </section>
+    <section class="card">
+        <div class="card1">
+            <img src="Assetes/LUNGO.jpg" alt="">
+            <h3>Lungo coffee</h3>
+            <p>Rich espresso with a smooth,
+                bold and balanced flavor.</p>
+            <div class="price-btn">
+                <p>Rs 200</p>
+                <button>Order Now</button>
+            </div>
+        </div>
+        <div class="card1">
+            <img src="Assetes/CAPPACHINO.jpg" alt="">
+            <h3>Cappuccino</h3>
+            <p>Creamy milk foam with
+                freshly brewed espresso.</p>
+            <div class="price-btn">
+                <p>Rs 200</p>
+                <button>Order Now</button>
+            </div>
+        </div>
+        <div class="card1">
+            <img src="Assetes/latte.jpg" alt="">
+            <h3>Latte Coffee</h3>
+            <p>Smooth espresso blended
+                with silky steamed milk.</p>
+            <div class="price-btn">
+                <p>Rs 200</p>
+                <button>Order Now</button>
+            </div>
+        </div>
+        <div class="card1">
+            <img src="Assetes/mocha.jpg" alt="">
+            <h3>Mocha coffee</h3>
+            <p>Chocolate and espresso
+                with a creamy finish.</p>
+            <div class="price-btn">
+                <p>Rs 200</p>
+                <button>Order Now</button>
+            </div>
+        </div>
+    </section>
+    <!----========CARD FIRST SECTION END==============-->
+
+    <!----========CARD SECOND SECTION START==========-->
+    <section class="txt1" id="dessert">
+        <h4>OUR SPECIAL DESSERT</h4>
+    </section>
+    <section class="card">
+        <div class="card1">
+            <img src="Assetes/chocobrownie.jpg" alt="">
+            <h3>Chocolate Brownie</h3>
+            <p>Soft chocolate brownie
+                with a rich cocoa taste.</p>
+            <div class="price-btn">
+                <p>Rs 200</p>
+                <button>Order Now</button>
+            </div>
+        </div>
+        <div class="card1">
+            <img src="Assetes/blueberry.jpg" alt="">
+            <h3> Cheesecake</h3>
+            <p>Creamy cheesecake topped
+                with fresh blueberries.</p>
+            <div class="price-btn">
+                <p>Rs 200</p>
+                <button>Order Now</button>
+            </div>
+        </div>
+        <div class="card1">
+            <img src="Assetes/redvelvet.jpg" alt="">
+            <h3>Red Velvet Cake</h3>
+            <p>Moist red velvet cake
+                with cream cheese frosting.</p>
+            <div class="price-btn">
+                <p>Rs 200</p>
+                <button>Order Now</button>
+            </div>
+        </div>
+        <div class="card1">
+            <img src="Assetes/trisamu.jpg" alt="">
+            <h3>Tiramisu</h3>
+            <p>Classic coffee-flavored
+                Italian layered dessert.</p>
+            <div class="price-btn">
+                <p>Rs 200</p>
+                <button>Order Now</button>
+            </div>
+        </div>
+    </section>
+    <!----========CARD SECOND  SECTION END==========-->
+
+    <!----==========EXPLORE  SECTION START===========-->
+    <section class="explore" id="shop">
+        <div class="left">
+            <img src="Assetes/65646 1.png" alt="">
+        </div>
+        <div class="text">
+            <h2>Check Out Our Best <br> Coffee Beans</h2> <br>
+            <button>Explore Out Products <i class="fa-solid fa-angle-right"></i></button>
+        </div>
+        <div class="right">
+            <img src="Assetes/exp2.png" alt="">
+        </div>
+    </section>
+    <!----==========EXPLORE  SECTION END============-->
+    <!----==========REVIEW  SECTION START============-->
+
+    <section class="review-section">
+        <h3>Come and Join</h3>
+        <h2>OUR HAPPY CUSTOMERS</h2>
+        <div class="customer-review">
+            <!-- =========Card 1======== -->
+            <div class="customer-review1">
+                <div class="top">
+                    <div class="profile">
+                        <img src="Assetes/2.jpeg" alt="">
+                        <div>
+                            <h4>Saniya Jauhari</h4>
+                            <p>Entrepreneur</p>
+                        </div>
+                    </div>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+                </div>
+                <p class="review">
+                    The coffee is always fresh and full of rich flavor. The cozy atmosphere
+                    and friendly staff make this café my favorite place to relax every day.
+                </p>
+            </div>
+            <!--============= Card 2 =============-->
+            <div class="customer-review1">
+                <div class="top">
+                    <div class="profile">
+                        <img src="Assetes/3.jpeg" alt="">
+                        <div>
+                            <h4>James Smith</h4>
+                            <p>Entrepreneur</p>
+                        </div>
+                    </div>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                </div>
+                <p class="review">
+                    Every cup is perfectly brewed with amazing taste and aroma. I highly
+                    recommend this coffee shop to anyone who loves premium quality coffee.
+                </p>
+            </div>
+            <!--========= Card 3 =========-->
+            <div class="customer-review1">
+                <div class="top">
+                    <div class="profile">
+                        <img src="Assetes/p.jpeg" alt="">
+                        <div>
+                            <h4>Jiggyasha Mishra</h4>
+                            <p>Entrepreneur</p>
+                        </div>
+                    </div>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+                </div>
+                <p class="review">
+                    Excellent service, delicious coffee, and beautiful ambiance. I always
+                    enjoy spending time here with friends and family. Truly a wonderful experience.
+                </p>
+            </div>
+        </div>
+    </section>
+    <!----==========REVIEW  SECTION END=============-->
+    <!----==========FOOTER FIRST SECTION START============-->
+    <section class="footer" id="about">
+        <div class="left1">
+            <img src="Assetes/download 1.png" alt="">
+        </div>
+        <div class="text3">
+            <h2>Join in and get 15% off!</h2><br>
+            <p>Subscribe to our new newslleter in get 15% off discount code.</p><br>
+            <button class="mail"><i class="fa-regular fa-envelope"></i>&nbsp; &nbsp;Email address</button>
+            <button>Subscribe</button>
+        </div>
+        <div class="right1">
+            <img src="Assetes/download 2.png" alt="">
+        </div>
+    </section>
+    <!----==========FOOTER FIRST SECTION END============-->
+    <!----==========FOOTER SECOND SECTION START============-->
+    <section class="footer2" id="login">
+
+        <div class="footer-logo">
+            <h2>Saniya's Café</h2>
+        </div>
+
+        <div class="footer-box">
+            <h3>PRIVACY</h3>
+            <a href="#">Terms of use</a>
+            <a href="#">Privacy policy</a>
+            <a href="#">Cookies</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>SERVICES</h3>
+            <a href="#">Shop</a>
+            <a href="#">Order ahead</a>
+            <a href="#">Menu</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>ABOUT US</h3>
+            <a href="#">Find a location</a>
+            <a href="#">About us</a>
+            <a href="#">Our story</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>INFORMATION</h3>
+            <a href="#">Plans & Pricing</a>
+            <a href="#">Sell your products</a>
+            <a href="#">Jobs</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>SOCIAL MEDIA</h3>
+
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+        </div>
+
+    </section>
+    <!----==========FOOTER SECOND SECTION END=============-->
+</body>
+
+</html>
